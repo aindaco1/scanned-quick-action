@@ -22,7 +22,30 @@ The output preserves each page’s visible dimensions, orientation, and order. I
 
 The grayscale preset renders at **150 PPI** with a 1° clockwise tilt that varies by ±0.5° per page. It applies 0.3-pixel blur and paper texture at a noise setting of 0.1. Brightness and contrast are neutral, with no yellow tint or border. Each page is embedded as a grayscale JPEG at quality 0.92. As in the Look Scanned preview, the slight rotation can clip content at the outer edges. [Look Scanned settings](https://lookscanned.io/en/scan/pdf)
 
-## Build
+## Development
+
+The workflow is ready to copy from the ZIP. To work on the source, use a Git
+checkout and run `git submodule update --init` once. Both the Platform commit
+and the [Finder Quick Action builder](shared/dust-wave-platform/tools/macos-quick-action/README.md)
+version are pinned. The builder requires Python 3.9+ during development.
+
+Edit [quick-action.json](quick-action.json) for the Finder settings and
+`Contents/Resources/workflowCustomImage.png` for the icon. Regenerate and check
+the workflow from the repository root.
+
+```sh
+./script/build_and_run.sh --build
+./script/build_and_run.sh --verify
+```
+
+Commit the generated property lists and thumbnail with their inputs. Verification
+runs the bundled helper on temporary PDFs and leaves Services alone. GitHub
+Actions runs the same check on macOS for pull requests and pushes to `main`.
+
+To install the checked workflow and refresh Services, use
+`./script/build_and_run.sh --install`.
+
+### Rebuild the PDF helper
 
 The native converter uses Swift, PDFKit, Core Graphics, Core Image, and Image I/O. Run these commands from the repository root on a Mac with Xcode Command Line Tools to rebuild the helper.
 
