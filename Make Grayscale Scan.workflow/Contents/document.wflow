@@ -59,7 +59,8 @@
 				<key>ActionParameters</key>
 				<dict>
 					<key>COMMAND_STRING</key>
-					<string>exec "$HOME/Library/Services/Make Grayscale Scan.workflow/Contents/Resources/grayscale-scan" "$@"
+					<string>resources="$HOME/Library/Services/"'Make Grayscale Scan.workflow/Contents/Resources'
+exec "$resources"/grayscale-scan "$@"
 </string>
 					<key>CheckedForUserDefaultShell</key>
 					<true/>
@@ -85,7 +86,7 @@
 				<key>Class Name</key>
 				<string>RunShellScriptAction</string>
 				<key>InputUUID</key>
-				<string>08659CE9-5B1D-4787-95C9-00F2EAACCD20</string>
+				<string>82A30549-ACED-57F2-8C85-345C3BD0B764</string>
 				<key>Keywords</key>
 				<array>
 					<string>Shell</string>
@@ -95,9 +96,9 @@
 					<string>Unix</string>
 				</array>
 				<key>OutputUUID</key>
-				<string>C2D1CA0D-5C5F-4A03-B04D-19FE044D9C32</string>
+				<string>A104EFD4-0CE9-5868-9FD0-E484B7BBF10F</string>
 				<key>UUID</key>
-				<string>06939641-FDFC-4E35-9570-391E176AEE84</string>
+				<string>25F0CA36-9665-5EE5-92F8-A84230BE52BC</string>
 				<key>UnlocalizedApplications</key>
 				<array>
 					<string>Automator</string>

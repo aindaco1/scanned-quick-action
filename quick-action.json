@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "name": "Make Grayscale Scan",
+  "fileTypes": ["com.adobe.pdf"],
+  "inputType": "com.apple.Automator.fileSystemObject.PDF",
+  "command": ["grayscale-scan"]
+}
