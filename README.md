@@ -39,8 +39,11 @@ the workflow from the repository root.
 ```
 
 Commit the generated property lists and thumbnail with their inputs. Verification
-runs the bundled helper on temporary PDFs and leaves Services alone. To install
-the checked workflow and refresh Services, use `./script/build_and_run.sh --install`.
+runs the bundled helper on temporary PDFs and leaves Services alone. GitHub
+Actions runs the same check on macOS for pull requests and pushes to `main`.
+
+To install the checked workflow and refresh Services, use
+`./script/build_and_run.sh --install`.
 
 ### Rebuild the PDF helper
 
